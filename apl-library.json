@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_techdocs_core",
+  "package": "mkdocs-techdocs-core",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_techdocs_core — مكتبة techdocs_core للغة APL للغة APL",
+  "description": "مكتبة techdocs_core للغة APL. كلمات عربية للغة APL تلف حزمة techdocs_core.",
+  "entry": "mkdocs_techdocs_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-techdocs-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_techdocs_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_techdocs_core"
+}
