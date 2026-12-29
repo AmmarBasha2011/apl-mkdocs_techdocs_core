@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mkdocs_techdocs_core للغة APL
 
 مكتبة techdocs_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `techdocs_core`.
